@@ -197,16 +197,14 @@ namespace EventController_rQP
         {
             if (pawn.story.traits != null)
             {
-                foreach (var item in pawn.story.traits.allTraits)
+                WorkTags workTags = WorkTags.Violent;
+                List<Trait> traits = pawn.story.traits.allTraits;
+                for (int i = traits.Count - 1; i >= 0; i--)
                 {
-                    List<Trait> traits = pawn.story.traits.allTraits;
-                    WorkTags workTags = WorkTags.Violent;
-                    for (int i = 0; i < traits.Count; i++)
+                    Trait trait = traits[i];
+                    if (!trait.Suppressed && (trait.def.disabledWorkTags & workTags) != 0)
                     {
-                        if (!traits[i].Suppressed && (traits[i].def.disabledWorkTags & workTags) != 0)
-                        {
-                            pawn.story.traits.RemoveTrait(item);
-                        }
+                        pawn.story.traits.RemoveTrait(trait);
                     }
                 }
             }
@@ -214,7 +212,7 @@ namespace EventController_rQP
             {
                 List<Gene> genesListForReading = pawn.genes.GenesListForReading;
                 WorkTags workTags = WorkTags.Violent;
-                for (int i = 0; i < genesListForReading.Count; i++)
+                for (int i = genesListForReading.Count - 1; i >= 0; i--)
                 {
                     if (genesListForReading[i].Active && (genesListForReading[i].def.disabledWorkTags & workTags) != 0)
                     {
