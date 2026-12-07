@@ -4,17 +4,17 @@
 	<RFGSetting_StrictQuestGuest>Strict quest guest</RFGSetting_StrictQuestGuest>
 	<RFGSetting_StrictQuestGuest_Tips>Quest guest will generate the very pawn race of its faction as much as possible. Turn off this will sometimes generate pawns not the very pawnkind of quest faction. (not xenotype, only main race concerned)</RFGSetting_StrictQuestGuest_Tips>
 
-	<RFGSetting_AlternateFactions>Alternate factions which has same pawn race</RFGSetting_AlternateFactions>
-	<RFGSetting_AlternateFactions_Tips>Factions with same pawn race will be alternative when generate pawns.(not xenotype, only main race concerned)</RFGSetting_AlternateFactions_Tips>
+	<RFGSetting_AlternateFactions>Alternate factions which have same pawn race</RFGSetting_AlternateFactions>
+	<RFGSetting_AlternateFactions_Tips>Factions with same pawn race will be alternatively valid even they are not from the same mod when generate pawns.(not xenotype, only main race concerned)</RFGSetting_AlternateFactions_Tips>
 
 	<RFGSetting_ToggleFrequency_Tips>Main function, if you want sometimes pawnkinds in other factions can generate in every faction, you can lower this value. Setting to 1.0 means it will generate the very pawn race of its current faction as much as possible, the mod cannot really reach 100% for now since if there's an error when generating pawn, basegame may fix it to another pawn. (not xenotype, only main race concerned)</RFGSetting_ToggleFrequency_Tips>
 	<RFGSetting_ToggleFrequency>Toggle how often the pawn will trigger the faction-bounded generation: </RFGSetting_ToggleFrequency>
 
 	<RFGSetting_ToggleNormalJoinerWeight>Toggle player faction weight of normal wanderer：</RFGSetting_ToggleNormalJoinerWeight>
-	<RFGSetting_ToggleNormalJoinerWeight_Tips>Higher value，normal wanderers will be more likely to be the pawn race of player faction (if player chooses a mod faction, they are more likely to be the race of this mod, however, some special races (for example, DragonionRace) which have special generation mechanic cannot be counted)</RFGSetting_ToggleNormalJoinerWeight_Tips>
+	<RFGSetting_ToggleNormalJoinerWeight_Tips>Higher value，normal wanderers will be more likely to be the pawn race of player faction (if player chooses a mod faction, they are more likely to be the race of this mod, however, the implementation of this option has decent behaviors in a new save which loaded RFG at start, it's flawed in old save which didn't load it, some special races (for example, DragonionRace) which have special generation mechanic cannot be counted)</RFGSetting_ToggleNormalJoinerWeight_Tips>
 
 	<RFGSetting_ToggleIdeoJoinerWeight>Toggle player faction weight of ideological ritual joiner：</RFGSetting_ToggleIdeoJoinerWeight>
-	<RFGSetting_ToggleIdeoJoinerWeight_Tips>Higher value，joiners from rituals will be more likely to be the pawn race of player faction (if player chooses a mod faction, they are more likely to be the race of this mod, however, some special races (for example, DragonionRace) which have special generation mechanic cannot be counted)</RFGSetting_ToggleIdeoJoinerWeight_Tips>
+	<RFGSetting_ToggleIdeoJoinerWeight_Tips>Higher value，joiners from rituals will be more likely to be the pawn race of player faction (if player chooses a mod faction, they are more likely to be the race of this mod, however, the implementation of this option has decent behaviors in a new save which loaded RFG at start, it's flawed in old save which didn't load it, some special races (for example, DragonionRace) which have special generation mechanic cannot be counted)</RFGSetting_ToggleIdeoJoinerWeight_Tips>
 
 	<RFGSetting_damageUntilDownedBypassShield>[DEBUG]DamageUntilDownedOrNotSpawnedBypassShield</RFGSetting_damageUntilDownedBypassShield>
 	<RFGSetting_damageUntilDownedBypassShield_Tips>Default: On. This is an option to avoid method DamageUntilDowned trigger damage absorption when pawn is not on the map (Some other mods didn't make a null check, result to pawn not spawn normally)</RFGSetting_damageUntilDownedBypassShield_Tips>
