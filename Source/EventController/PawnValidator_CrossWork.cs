@@ -214,9 +214,10 @@ namespace EventController_rQP
                 WorkTags workTags = WorkTags.Violent;
                 for (int i = genesListForReading.Count - 1; i >= 0; i--)
                 {
-                    if (genesListForReading[i].Active && (genesListForReading[i].def.disabledWorkTags & workTags) != 0)
+                    Gene gene = genesListForReading[i];
+                    if (gene.Active && (gene.def.disabledWorkTags & workTags) != 0)
                     {
-                        pawn.genes.RemoveGene(genesListForReading[i]);
+                        pawn.genes.RemoveGene(gene);
                     }
                 }
             }

@@ -8,7 +8,7 @@ namespace EventController_rQP
         /// The three settings our mod has.
         /// </summary>
         public static bool strictQuestGuest = true;
-        public static bool alternativeFaction = false;
+        public static bool alternativeFaction = true;
         public static float strictChance = 1.0f;
         public static float ideoJoinerWeight = 0.5f;
         public static float normalJoinerWeight = 0.5f;

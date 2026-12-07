@@ -1,6 +1,7 @@
 ﻿using EventController_rQP;
 using HarmonyLib;
 using RimWorld;
+using System.Diagnostics;
 using Verse;
 
 namespace raceQuestPawn;
@@ -70,15 +71,17 @@ public class patch_PawnGenerator_GeneratePawn
             var kinddef = request.KindDef;
 
             bool default_filter = assumed_faction.modContentPack.PackageId != kinddef.modContentPack.PackageId;
+
             if (RealFactionGuestSettings.alternativeFaction && default_filter)
             {
                 var factionpawnraces = EventController_Work.GetFactionPawnRaces();
 
                 if (factionpawnraces.ContainsKey(assumed_faction))
                 {
-                    default_filter = factionpawnraces[assumed_faction].Contains(kinddef.race);
+                    default_filter = !factionpawnraces[assumed_faction].Contains(kinddef.race);
                 }
             }
+
             bool chance = Rand.Chance(RealFactionGuestSettings.strictChance);
             bool strict = chance && default_filter;
             if (strict
