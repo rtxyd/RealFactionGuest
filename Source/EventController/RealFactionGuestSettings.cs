@@ -7,6 +7,7 @@ namespace EventController_rQP
         /// <summary>
         /// The three settings our mod has.
         /// </summary>
+        private int configVersion = 0;
         public static bool strictQuestGuest = true;
         public static bool alternativeFaction = true;
         public static float strictChance = 1.0f;
@@ -24,6 +25,7 @@ namespace EventController_rQP
         public override void ExposeData()
         {
             base.ExposeData();
+            Scribe_Values.Look(ref configVersion, "configVersion", 0);
             Scribe_Values.Look(ref strictQuestGuest, "strictQuestGuest", true);
             Scribe_Values.Look(ref factionLeaderValidator, "factionLeaderValidator", true);
             Scribe_Values.Look(ref damageUntilDownedBypassShield, "damageUntilDownedBypassShield", true);
@@ -42,6 +44,14 @@ namespace EventController_rQP
                 Scribe_Values.Look(ref dontAdjustXenotypeForRabbie, "dontAdjustXenotypeForRabbie", false);
             }
             Scribe_Values.Look(ref alternativeFaction, "alternativeFaction", true);
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                if (configVersion < 1)
+                {
+                    configVersion = 1;
+                    alternativeFaction = true;
+                }
+            }
             Scribe_Values.Look(ref strictChance, "guestChance", 1.0f);
             Scribe_Values.Look(ref normalJoinerWeight, "normalJoinerWeight", 0.5f);
             Scribe_Values.Look(ref ideoJoinerWeight, "ideoJoinerWeight", 0.5f);
