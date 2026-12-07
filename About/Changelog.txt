@@ -1,5 +1,7 @@
 # Changelog for RealFactionGuest
 
+Forked 1.7.0 Update to 1.7.0, fixed alternate faction not working, added config versioning to prevent issues with future updates.
+
 Forked 1.6.2h Update modsetting descriptions
 
 Forked 1.6.2g Fix faction filter, add exception details
