@@ -41,7 +41,7 @@ namespace EventController_rQP
             {
                 Scribe_Values.Look(ref dontAdjustXenotypeForRabbie, "dontAdjustXenotypeForRabbie", false);
             }
-            Scribe_Values.Look(ref alternativeFaction, "alternativeFaction", false);
+            Scribe_Values.Look(ref alternativeFaction, "alternativeFaction", true);
             Scribe_Values.Look(ref strictChance, "guestChance", 1.0f);
             Scribe_Values.Look(ref normalJoinerWeight, "normalJoinerWeight", 0.5f);
             Scribe_Values.Look(ref ideoJoinerWeight, "ideoJoinerWeight", 0.5f);
