@@ -8,7 +8,7 @@ namespace EventController_rQP
         /// The three settings our mod has.
         /// </summary>
         private int configVersion = 1;
-        public static bool strictQuestGuestPower = true;
+        public static bool strictQuestGuest = true;
         public static bool matchesFactionByRace = true;
         public static bool alternativeFaction = true;
         public static float strictChance = 1.0f;
@@ -27,7 +27,7 @@ namespace EventController_rQP
         {
             base.ExposeData();
             Scribe_Values.Look(ref configVersion, "configVersion", 0);
-            Scribe_Values.Look(ref strictQuestGuestPower, "strictQuestGuest", true);
+            Scribe_Values.Look(ref strictQuestGuest, "strictQuestGuest", true);
             Scribe_Values.Look(ref matchesFactionByRace, "matchesFactionByRace", true);
             Scribe_Values.Look(ref factionLeaderValidator, "factionLeaderValidator", true);
             Scribe_Values.Look(ref damageUntilDownedBypassShield, "damageUntilDownedBypassShield", true);
@@ -62,7 +62,7 @@ namespace EventController_rQP
         {
             creepJoinerGenerateNoLimit = true;
             creepJoinerValidator = true;
-            strictQuestGuestPower = true;
+            strictQuestGuest = true;
             damageUntilDownedBypassShield = true;
             if (ModsConfig.BiotechActive && ModsConfig.IsActive("RunneLatki.RabbieRaceMod"))
             {
