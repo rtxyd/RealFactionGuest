@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<!--ModSetting-->
-	<RFGSetting_StrictQuestGuestPower>Strict quest guest combatpower</RFGSetting_StrictQuestGuestPower>
-	<RFGSetting_StrictQuestGuestPower_Tips>Quest guest will generate a pawnkind with equivalent combatpower of its faction as much as possible. Turn off this will sometimes generate pawns not the very pawnkind of quest faction. (not xenotype, only main race concerned)</RFGSetting_StrictQuestGuestPower_Tips>
+	<RFGSetting_StrictQuestGuestPower>Strict pawnkind list of pawn's faction </RFGSetting_StrictQuestGuestPower>
+	<RFGSetting_StrictQuestGuestPower_Tips>Quest guest will generate a pawnkind of its faction's generation list as much as possible.(Caution: If the least combat power of the list is still high, it will still genrate) Turn off this will sometimes generate pawns not the very pawnkind of quest faction. (not xenotype, only main race concerned)</RFGSetting_StrictQuestGuestPower_Tips>
 
 	<RFGSetting_MatchesFactionByRace>Allow faction matching by race</RFGSetting_MatchesFactionByRace>
 	<RFGSetting_MatchesFactionByRace_Tips>If the pawnkind's race is from the same mod as it's faction, allow generation</RFGSetting_MatchesFactionByRace_Tips>

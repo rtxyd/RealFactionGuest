@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-	<RFGSetting_StrictQuestGuest>严格匹配小人威胁点数</RFGSetting_StrictQuestGuest>
-	<RFGSetting_StrictQuestGuest_Tips>任务访客将尽量生成匹配的小人威胁点数，关闭该选项后任务将有一定概率生成非任务派系种族的小人.（异种类型不会被考虑，只考虑主种族）</RFGSetting_StrictQuestGuest_Tips>
+	<RFGSetting_StrictQuestGuest>严格匹配派系的生成列表</RFGSetting_StrictQuestGuest>
+	<RFGSetting_StrictQuestGuest_Tips>任务访客将尽量生成匹配派系的小人（注意：开启后如果派系小人的最小威胁点数就很高也会生成），关闭该选项后任务将有一定概率生成非任务派系种族的小人.（异种类型不会被考虑，只考虑主种族）</RFGSetting_StrictQuestGuest_Tips>
 
 	<RFGSetting_MatchesFactionByRace>放行种族和派系匹配的生成</RFGSetting_MatchesFactionByRace>
 	<RFGSetting_MatchesFactionByRace_Tips>如果小人种类中的种族属性与派系定义来自同一mod，允许生成</RFGSetting_MatchesFactionByRace_Tips>
