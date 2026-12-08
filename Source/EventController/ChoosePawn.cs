@@ -67,7 +67,7 @@ namespace EventController_rQP
                     return pawnToChoose.ToHashSet().RandomElement();
                 }
             }
-            else if (RealFactionGuestSettings.strictQuestGuestPower && flag)
+            else if (RealFactionGuestSettings.strictQuestGuest && flag)
             {
                 return ChoosePawnKindInner_A(pawnKinds, combatPower);
             }
