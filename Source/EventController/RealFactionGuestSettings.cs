@@ -7,8 +7,9 @@ namespace EventController_rQP
         /// <summary>
         /// The three settings our mod has.
         /// </summary>
-        private int configVersion = 0;
-        public static bool strictQuestGuest = true;
+        private int configVersion = 1;
+        public static bool strictQuestGuestPower = true;
+        public static bool matchesFactionByRace = true;
         public static bool alternativeFaction = true;
         public static float strictChance = 1.0f;
         public static float ideoJoinerWeight = 0.5f;
@@ -26,7 +27,8 @@ namespace EventController_rQP
         {
             base.ExposeData();
             Scribe_Values.Look(ref configVersion, "configVersion", 0);
-            Scribe_Values.Look(ref strictQuestGuest, "strictQuestGuest", true);
+            Scribe_Values.Look(ref strictQuestGuestPower, "strictQuestGuest", true);
+            Scribe_Values.Look(ref matchesFactionByRace, "matchesFactionByRace", true);
             Scribe_Values.Look(ref factionLeaderValidator, "factionLeaderValidator", true);
             Scribe_Values.Look(ref damageUntilDownedBypassShield, "damageUntilDownedBypassShield", true);
             Scribe_Values.Look(ref creepJoinerValidator, "creepJoinerValidator", true);
@@ -46,10 +48,10 @@ namespace EventController_rQP
             Scribe_Values.Look(ref alternativeFaction, "alternativeFaction", true);
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
-                if (configVersion < 1)
+                if (configVersion < 2)
                 {
-                    configVersion = 1;
-                    alternativeFaction = true;
+                    configVersion = 2;
+                    alternativeFaction = false;
                 }
             }
             Scribe_Values.Look(ref strictChance, "guestChance", 1.0f);
@@ -60,7 +62,7 @@ namespace EventController_rQP
         {
             creepJoinerGenerateNoLimit = true;
             creepJoinerValidator = true;
-            strictQuestGuest = true;
+            strictQuestGuestPower = true;
             damageUntilDownedBypassShield = true;
             if (ModsConfig.BiotechActive && ModsConfig.IsActive("RunneLatki.RabbieRaceMod"))
             {

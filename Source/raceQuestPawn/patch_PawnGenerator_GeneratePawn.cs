@@ -72,6 +72,11 @@ public class patch_PawnGenerator_GeneratePawn
 
             bool default_filter = assumed_faction.modContentPack.PackageId != kinddef.modContentPack.PackageId;
 
+            if (default_filter && RealFactionGuestSettings.matchesFactionByRace)
+            {
+                default_filter = assumed_faction.modContentPack.PackageId != kinddef.race.modContentPack.PackageId;
+            }
+
             if (RealFactionGuestSettings.alternativeFaction && default_filter)
             {
                 var factionpawnraces = EventController_Work.GetFactionPawnRaces();
