@@ -61,8 +61,8 @@ namespace EventController_rQP
             {
                 listingStandard.CheckboxLabeled("RFGSetting_dontAdjustXenotypeForRabbie".Translate(), ref RealFactionGuestSettings.dontAdjustXenotypeForRabbie, "RFGSetting_dontAdjustXenotypeForRabbie_Tips".Translate());
             }
-            listingStandard.CheckboxLabeled("RFGSetting_StrictQuestGuestPower".Translate(), ref RealFactionGuestSettings.strictQuestGuestPower, "RFGSetting_StrictQuestGuestPower_Tips".Translate());
-            listingStandard.CheckboxLabeled("RFGSetting_StrictQuestGuestPower".Translate(), ref RealFactionGuestSettings.strictQuestGuestPower, "RFGSetting_StrictQuestGuestPower_Tips".Translate());
+            listingStandard.CheckboxLabeled("RFGSetting_StrictQuestGuest".Translate(), ref RealFactionGuestSettings.strictQuestGuestPower, "RFGSetting_StrictQuestGuest_Tips".Translate());
+            listingStandard.CheckboxLabeled("RFGSetting_MatchesFactionByRace".Translate(), ref RealFactionGuestSettings.matchesFactionByRace, "RFGSetting_MatchesFactionByRace_Tips".Translate());
             listingStandard.CheckboxLabeled("RFGSetting_AlternateFactions".Translate(), ref RealFactionGuestSettings.alternativeFaction, "RFGSetting_AlternateFactions_Tips".Translate());
 
             //Rect rectb = new Rect(listingStandard.ColumnWidth - 225, Text.LineHeight + 30, 450, Text.LineHeight + 10);

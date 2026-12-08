@@ -5,7 +5,7 @@
 	<RFGSetting_StrictQuestGuestPower_Tips>Most cases, it will generate a pawnkind of its faction's generation list as much as possible.(Caution: If the least combat power of the list is still high, it will still genrate) Turn off this will sometimes generate pawns not the very pawnkind of quest faction. (not xenotype, only main race concerned)</RFGSetting_StrictQuestGuestPower_Tips>
 
 	<RFGSetting_MatchesFactionByRace>Allow faction matching by race</RFGSetting_MatchesFactionByRace>
-	<RFGSetting_MatchesFactionByRace_Tips>If the pawnkind's race is from the same mod as it's faction, allow generation</RFGSetting_MatchesFactionByRace_Tips>
+	<RFGSetting_MatchesFactionByRace_Tips>If the pawnkind's race attribute is from the same mod as it's faction, allow generation</RFGSetting_MatchesFactionByRace_Tips>
 	
 	<RFGSetting_AlternateFactions>Alternate factions which have same pawn race</RFGSetting_AlternateFactions>
 	<RFGSetting_AlternateFactions_Tips>Factions with same pawn race will be alternatively valid even they are not from the same mod when generate pawns.(not xenotype, only main race concerned)</RFGSetting_AlternateFactions_Tips>

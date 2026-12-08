@@ -3,8 +3,8 @@
 	<RFGSetting_StrictQuestGuest>严格匹配派系的生成列表</RFGSetting_StrictQuestGuest>
 	<RFGSetting_StrictQuestGuest_Tips>大部分情况下将尽量生成匹配派系的小人（注意：开启后如果派系小人的最小威胁点数就很高也会生成），关闭该选项后任务将有一定概率生成非任务派系种族的小人.（异种类型不会被考虑，只考虑主种族）</RFGSetting_StrictQuestGuest_Tips>
 
-	<RFGSetting_MatchesFactionByRace>放行种族和派系匹配的生成</RFGSetting_MatchesFactionByRace>
-	<RFGSetting_MatchesFactionByRace_Tips>如果小人种类中的种族属性与派系定义来自同一mod，允许生成</RFGSetting_MatchesFactionByRace_Tips>
+	<RFGSetting_MatchesFactionByRace>放行种族属性和派系匹配的生成</RFGSetting_MatchesFactionByRace>
+	<RFGSetting_MatchesFactionByRace_Tips>如果小人种类中的种族属性与预测派系定义来自同一mod，允许生成</RFGSetting_MatchesFactionByRace_Tips>
 
 	<RFGSetting_AlternateFactions>拥有相同种族的派系间可交替生成</RFGSetting_AlternateFactions>
 	<RFGSetting_AlternateFactions_Tips>拥有相同种族的派系在生成小人时即使不属于同一mod也会被放行（异种类型不会被考虑，只考虑主种族）</RFGSetting_AlternateFactions_Tips>
