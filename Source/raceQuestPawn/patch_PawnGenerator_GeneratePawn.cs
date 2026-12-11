@@ -19,14 +19,14 @@ public class patch_PawnGenerator_GeneratePawn
                 return;
             }
 
-            FactionDef assumed_faction = null;
-            bool isNotVanillaWandererJoin = true;
-            if (request.Faction == null && request.KindDef.modContentPack.PackageId.StartsWith("ludeon"))
-            {
-                if ((EventController_Work.ongoingEvents & OngoingEvent.WandererJoin) == 0) return;
-                isNotVanillaWandererJoin = false;
-                assumed_faction = PawnValidator_CrossWork.OutputAssumedFaction(ref request);
-            }
+            //FactionDef assumed_faction = null;
+            //bool isNotVanillaWandererJoin = true;
+            //if (request.Faction == null && request.KindDef.modContentPack.PackageId.StartsWith("ludeon"))
+            //{
+            //    if ((EventController_Work.ongoingEvents & OngoingEvent.WandererJoin) == 0) return;
+            //    isNotVanillaWandererJoin = false;
+            //    assumed_faction = PawnValidator_CrossWork.OutputAssumedFaction(ref request);
+            //}
 
             if (request.KindDef.RaceProps != null && (
                     request.KindDef.RaceProps.Animal
@@ -57,17 +57,18 @@ public class patch_PawnGenerator_GeneratePawn
                 return;
             }
 
-            if (isNotVanillaWandererJoin && PawnValidator_CrossWork.IsNotFromVanilla())
+            if (PawnValidator_CrossWork.IsNotFromVanilla())
             {
                 return;
             }
 
             //new TestTool().TestTool_ForceRabbie(ref request);
             //Log.Message($"request : {(request.Faction != null ? request.Faction.def.defName : "none")}, {(request.KindDef != null ? request.KindDef.defName : "none")}");
-            if (assumed_faction == null && request.Faction != null)
-            {
-                assumed_faction = request.Faction.def;
-            }
+            //if (assumed_faction == null && request.Faction != null)
+            //{
+            //    assumed_faction = request.Faction.def;
+            //}
+            FactionDef assumed_faction = request.Faction.def;
             var kinddef = request.KindDef;
 
             bool default_filter = assumed_faction.modContentPack.PackageId != kinddef.modContentPack.PackageId;
