@@ -1,5 +1,7 @@
 # Changelog for RealFactionGuest
 
+Forked 1.7.2 Removed broken wanderer join options.
+
 Forked 1.7.1a Fix english localization and field name
 
 Forked 1.7.1 Add modsetting "Allow faction matches race", localizations tweaks
