@@ -81,6 +81,7 @@ namespace EventController_rQP
                                 allRaces.Add(race);
                                 if (!racePawnHiddenFactions.TryGetValue(race, out var set))
                                 {
+                                    set = new HashSet<FactionDef>();
                                     racePawnHiddenFactions[race] = set;
                                 }
                                 set.Add(f);
